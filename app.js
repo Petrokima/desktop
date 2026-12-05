@@ -798,6 +798,7 @@ const LOC_FLAG = {
   impossible_travel:['Impossible travel speed', 'c-red'],
   browser_android:  ['Browser instead of app', 'c-blue'],
   browser_ios:      ['iPhone browser instead of app', 'c-blue'],   // 152
+  not_play:         ['Download app instead of Google Play', 'c-blue'],   // 161
   old_app:          ['Old app version', 'c-blue'],
   no_site_point:    ['Project has no map point', 'c-orange'],
   gps_unchecked:    ['Fake-GPS check not done', 'c-blue'],
